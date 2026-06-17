@@ -1,0 +1,20 @@
+{
+  "name": "caloriz-build-catalog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Офлайн-пайплайн сборки caloriz-foods.sqlite (большая база продуктов)",
+  "scripts": {
+    "build": "tsx build.ts",
+    "build:seed": "tsx build.ts --seed-only"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "csv-parse": "^5.6.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2"
+  }
+}
